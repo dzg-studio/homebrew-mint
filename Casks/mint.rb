@@ -1,6 +1,6 @@
 cask "mint" do
-  version "1.2.5"
-  sha256 "25470f41685c7404fd188341bf4363a94d81e06c1683f471325cf8ab1e75af94"
+  version "1.2.6"
+  sha256 "cf63017ff479129c0c141b537f6a8e69c718defeb4732b83335d72940c0ca798"
 
   url "https://github.com/dzg-studio/mint-releases/releases/download/v#{version}/Mint-#{version}-macOS.dmg"
   name "Mint"
